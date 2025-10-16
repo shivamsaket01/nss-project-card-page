@@ -1,0 +1,282 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+/* SECTION TITLE */
+.heading {
+  font-size: 3vw;
+  font-weight: 700;
+  margin-bottom: 5vh;
+  text-align: center;
+}
+
+/* MAIN PRESIDENT CARD */
+.full-width-card {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 80vw;
+  background-color: #0c0f16;
+  border-radius: 2vw;
+  padding: 4vh 3vw;
+  gap: 4vw;
+  box-shadow: 0 0 1vw rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+  margin: 0 auto;
+}
+
+.full-width-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 2vw rgba(255, 255, 255, 0.2);
+}
+
+.leader-image img {
+  width: 18vw;
+  height: 35vh;
+  border-radius: 1vw;
+  object-fit: cover;
+}
+
+.leader-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 50vw;
+}
+
+.leader-info h2 {
+  font-size: 2.2vw;
+  font-weight: 700;
+  text-shadow: 0 0.3vh 0.3vh #ccc;
+}
+
+.leader-info h3 {
+  font-size: 1.6vw;
+  color: orange;
+  font-weight: 600;
+  margin-top: 1vh;
+  margin-bottom: 2vh;
+}
+
+.leader-info p {
+  font-size: 1vw;
+  color: #ccc;
+  line-height: 1.5;
+  margin-bottom: 3vh;
+}
+
+.social-icons a {
+  color: white;
+  margin-right: 1.5vw;
+  font-size: 1.5vw;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: orange;
+  transform: scale(1.2);
+}
+
+/* ------------- SECOND SECTION (TWO CARDS) ------------- */
+
+.leaders-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 4vw;
+  flex-wrap: wrap;
+  width: 200vw;
+  padding: 15vh 4;
+}
+
+.mini-card {
+  background-color: #0c0f16;
+  border-radius: 1.5vw;
+  width: 50vw;
+  text-align: center;
+  padding: 4vh 4vw;
+  box-shadow: 0 0 1vw rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.mini-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 2vw rgba(255, 255, 255, 0.2);
+}
+
+.leader-img {
+  width: 30vw;
+  height: 30vh;
+  border-radius: 1vw;
+  object-fit: cover;
+  margin-bottom: 2vh;
+}
+
+/* Text below the image */
+.mini-card h2 {
+  font-size: 1.8vw;
+  font-weight: 700;
+  margin-top: 1vh;
+}
+
+.position {
+  font-size: 1.2vw;
+  font-weight: 600;
+  margin-bottom: 2vh;
+}
+
+.yellow {
+  color: #f1c40f;
+}
+
+.mini-card p {
+  font-size: 1vw;
+  color: #ccc;
+  line-height: 1.5;
+  padding: 0 1vw;
+}
+
+/* ICONS IN MINI CARDS */
+.mini-card .social-icons a {
+  color: white;
+  font-size: 1.4vw;
+  margin: 0 0.8vw;
+  transition: 0.3s;
+}
+
+.mini-card .social-icons a:hover {
+  color: #f1c40f;
+  transform: scale(1.2);
+}
+
+/* Container for mini cards */
+.mini-card-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 2vw;
+  padding: 10vh 0;
+}
+
+/* Mini card design */
+.mini-card {
+  background-color: #0c0f16;
+  border-radius: 0.8vw;
+  width: 18vw;
+  height: 50vh;
+  padding: 2vh 1.2vw;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 0.8vw rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.mini-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 1.5vw rgba(255, 255, 255, 0.2);
+}
+
+/* Image inside mini-card */
+.mini-card .leader-img {
+  width: 9vw;
+  height: 18vh;
+  border-radius: 0.8vw;
+  object-fit: cover;
+  margin-bottom: 1.5vh;
+}
+
+/* Titles */
+.mini-card h2 {
+  font-size: 1.1vw;
+  margin: 1vh 0 0.5vh;
+}
+
+.mini-card .position {
+  font-size: 0.9vw;
+  margin-bottom: 1vh;
+}
+
+.mini-card p {
+  font-size: 0.8vw;
+  color: #ccc;
+  line-height: 1.4;
+  margin-bottom: 1.5vh;
+  padding: 0 0.5vw;
+}
+
+/* Social icons */
+.mini-card .social-icons a {
+  color: white;
+  font-size: 1vw;
+  margin: 0 0.4vw;
+  transition: 0.3s;
+}
+
+.mini-card .social-icons a:hover {
+  color: orange;
+  transform: scale(1.2);
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .full-width-card {
+    flex-direction: column;
+    width: 90vw;
+    padding: 5vh 5vw;
+    text-align: center;
+  }
+
+  .leader-image img {
+    width: 60vw;
+    height: 30vh;
+  }
+
+  .leader-info {
+    width: 80vw;
+  }
+
+  .leader-info h2 {
+    font-size: 6vw;
+  }
+
+  .leader-info h3 {
+    font-size: 4.5vw;
+  }
+
+  .leader-info p {
+    font-size: 3.5vw;
+  }
+
+  .leaders-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .mini-card {
+    width: 80vw;
+    margin-bottom: 5vh;
+  }
+
+  .leader-img {
+    width: 60vw;
+    height: 30vh;
+  }
+
+  .mini-card h2 {
+    font-size: 5vw;
+  }
+
+  .position {
+    font-size: 3.5vw;
+  }
+
+  .mini-card p {
+    font-size: 3.5vw;
+  }
+}
